@@ -5,7 +5,7 @@ description: >-
   pre-commit hooks.
 version: 0.5.0
 resolution: workspace
-repository: https://github.com/flutter/agent-plugins
+repository: https://github.com/reidbaker/skills
 issue_tracker: https://github.com/flutter/agent-plugins/issues
 
 topics:
